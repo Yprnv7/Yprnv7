@@ -1,21 +1,21 @@
-# Hi, I'm Pranav Yeleswarapu 👋
+# Pranav Yeleswarapu
 
 **Data Engineer & AI Systems Engineer**  
-Hyderabad, India 
+Hyderabad, India  
 [LinkedIn](https://www.linkedin.com/in/pranavyeleswarapu) · [GitHub](https://github.com/Yprnv7) · [Email](mailto:yeleswarapupranav@gmail.com)
 
 ---
 
-I build low-latency data pipelines, streaming architectures, and grounded retrieval systems. My engineering focus centers on **transactional consistency**, **streaming Change Data Capture (CDC)**, **serverless columnar lakehouses (DuckDB / Parquet)**, and **empirically evaluated hybrid search (RAG)**.
+I build low-latency data pipelines, streaming architectures, native macOS developer utilities, and grounded retrieval systems. My engineering focus centers on **transactional consistency**, **streaming Change Data Capture (CDC)**, **serverless columnar lakehouses (DuckDB / Parquet)**, **native Apple Silicon systems software**, and **empirically evaluated hybrid search (RAG)**.
 
 Every project in my portfolio is accompanied by reproducible benchmark scripts, unit and property-based test suites, and honest empirical trade-off evaluations.
 
 ---
 
-## 🚀 Featured Engineering Projects
+## Featured Engineering Projects
 
 ### 1. [NeuroFlow Hybrid RAG](https://github.com/Yprnv7/neuroflow-hybrid-rag)
-*Flagship AI Engineering Project*
+*Flagship AI Engineering Project (supersedes the earlier [neuroflow](https://github.com/Yprnv7/neuroflow) v1 prototype)*
 
 Hybrid search and retrieval engine combining sparse lexical matching, dense embeddings, Reciprocal Rank Fusion, cross-encoder reranking, and a calibrated semantic cache for technical and regulatory retrieval.
 
@@ -184,19 +184,43 @@ Enterprise-grade feature store and MLOps platform delivering sub-microsecond onl
 
 ---
 
-## 🛠️ Technical Toolkit
+### 14. [Crucial](https://github.com/Yprnv7/crucial)
+*Native macOS Storage Inspector, Developer Cache Cleaner & Uninstaller*
+
+Open-source native macOS disk telemetry and cleanup application built in Swift 6, SwiftUI, and Metal with reversible Trash staging and zero background daemons.
+
+- **Symlink-Safe Recursive Sizing:** Enumerates filesystems with `FileSystemSizer` while skipping symbolic links so macOS system firmlinks and external mounts never inflate byte totals.
+- **Reversible Trash-First Cleanup:** Routes every deleted developer cache, orphaned Library bundle, and LaunchAgent through `FileManager.trashItem` and `NSWorkspace` recycling (`SafetyTrashService`), refusing to unlink protected system roots.
+- **3-Stage Duplicate Detection:** Confirms identical files sequentially via byte length, 4 KB header/tail fingerprints, and full CryptoKit SHA-256 verification.
+- **Stack:** Swift 6, SwiftUI, AppKit, CryptoKit, Swift Charts, XCTest (`swift build` / `swift test`, 3.7 MB `arm64` DMG).
+
+---
+
+### 15. [Hyderabad Creative Map](https://github.com/Yprnv7/hyderabad-creative-map)
+*Spatial Discovery Directory & Live Cultural Radar*
+
+Interactive spatial map and discovery interface surfacing verified creative studios, design spaces, architecture landmarks, and live cultural events across Hyderabad.
+
+- **Client-Side Spatial Search & Filtering:** Fast category filtering, neighborhood navigation, and responsive desktop/mobile map rendering backed by React, TypeScript, and MapLibre GL JS (with automatic OpenStreetMap raster tile fallback when custom provider keys are omitted).
+- **Automated Live Event Ingestion:** Scheduled Python pipeline fetches and normalizes curated RSS/cultural event feeds with strict TLS validation and zero hardcoded secrets.
+- **Stack:** TypeScript, React, Vite, Tailwind CSS, MapLibre GL JS, Python, GitHub Actions, GitHub Pages.
+
+---
+
+## Technical Toolkit
 
 | Category | Technologies & Frameworks |
 | :--- | :--- |
 | **Streaming & Message Brokers** | Apache Kafka, Kafka Streams, Redpanda, Debezium, RabbitMQ |
 | **Data Warehousing & Query Engines** | DuckDB, Apache Parquet, PyArrow, PostgreSQL, ClickHouse, dbt |
 | **Search & Information Retrieval** | BM25Okapi, BGE Embeddings, Cross-Encoders, Reciprocal Rank Fusion, Vector Databases (Qdrant, Redis) |
-| **Data Governance & Reliability** | OpenLineage, Marquez, Hypothesis (Property-Based Testing), Pydantic Contracts, GDPR Article 17 Purges |
-| **Languages & Tooling** | Python, Go 1.23, Java 21, SQL, TypeScript / Node.js, Docker, Docker Compose, Linux, Git, GitHub Actions, Maven, Ruff |
+| **Native & Spatial Systems** | Swift 6, SwiftUI, CryptoKit, React, TypeScript, Vite, MapLibre GL JS |
+| **Data Governance & Security** | OpenLineage, Marquez, Hypothesis (Property-Based Testing), Pydantic Contracts, CodeQL, OpenSSF Scorecard |
+| **Languages & Tooling** | Python, Go 1.23, Java 21, Swift 6, SQL, TypeScript / Node.js, Docker, Docker Compose, GitHub Actions, Maven, Ruff |
 
 ---
 
-## 📬 Contact & Links
+## Contact & Links
 
 - **GitHub:** [@Yprnv7](https://github.com/Yprnv7)
 - **LinkedIn:** [linkedin.com/in/pranavyeleswarapu](https://www.linkedin.com/in/pranavyeleswarapu)
